@@ -9,8 +9,8 @@
 
 body {
     font-family: Georgia, serif;
-    background-color: #faf8f5;
-    color: #39312e;
+    background-color: #fff5f7;
+    color: #49343b;
     line-height: 1.7;
 }
 
@@ -18,7 +18,7 @@ body {
 header {
     text-align: center;
     padding: 85px 20px;
-    background-color: #eee6df;
+    background-color: #f2d5dd;
 }
 
 header h1 {
@@ -33,7 +33,7 @@ header p {
 
 /* NAVIGATION */
 nav {
-    background-color: #39312e;
+    background-color: #794b5b;
     text-align: center;
     padding: 18px;
 }
@@ -59,7 +59,7 @@ section {
 }
 
 section h2 {
-    color: #a9787e;
+    color: #a65e78;
     margin-bottom: 15px;
     font-size: 27px;
 }
@@ -68,6 +68,6 @@ section h2 {
 footer {
     text-align: center;
     padding: 25px;
-    background-color: #eee6df;
+    background-color: #f2d5dd;
     margin-top: 50px;
 }
