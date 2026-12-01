@@ -1,0 +1,73 @@
+
+/* GENERAL WEBSITE STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #faf8f5;
+    color: #39312e;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 85px 20px;
+    background-color: #eee6df;
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #39312e;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e8bfc3;
+}
+
+/* SECTIONS */
+section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #a9787e;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #eee6df;
+    margin-top: 50px;
+}
