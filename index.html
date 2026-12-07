@@ -4,14 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sofia Balette | Professional Portfolio</title>
-    <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="style.css?v=8">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-    <header>
+    <header id="top">
         <img src="headshot.jpg" alt="Sofia Balette" class="headshot">
         <h1>Sofia Balette</h1>
         <p>Finance &amp; MIS Student at Baylor University</p>
+        <div class="hero-buttons">
+            <a class="button" href="#experience">View My Experience</a>
+            <a class="button button-light" href="https://www.linkedin.com/in/sofia-balette/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        </div>
     </header>
 
     <nav>
@@ -27,114 +32,185 @@
 
     <main>
         <section id="about">
-            <h2>About Me</h2>
-            <p>Welcome to my professional portfolio! I am a student at Baylor University with interests in Finance, Management Information Systems, and professional development.</p>
-            <br>
-            <p>Outside of school, I love to ski and shop. I enjoy making time for the things I love while continuing to grow both personally and professionally.</p>
+            <div class="container reveal">
+                <h2>About Me</h2>
+                <p>Welcome to my professional portfolio! I am a student at Baylor University with interests in Finance, Management Information Systems, and professional development.</p>
+                <p>Outside of school, I love to ski and shop. I enjoy making time for the things I love while continuing to grow both personally and professionally.</p>
+            </div>
         </section>
 
         <section id="education">
-            <h2>Education</h2>
-            <div class="entry">
-                <h3>Baylor University</h3>
-                <p>Bachelor of Business Administration</p>
-                <p>Planned Double Major: Finance and MIS</p>
-                <p>Expected Graduation: May 2029</p>
-            </div>
-            <div class="entry">
-                <h3>Baylor Distinction Award</h3>
-                <p>Academic scholarship | 2025–2026</p>
+            <div class="container reveal">
+                <h2>Education</h2>
+                <div class="entry">
+                    <h3>Baylor University</h3>
+                    <p>Bachelor of Business Administration</p>
+                    <p>Planned Double Major: Finance and MIS</p>
+                    <p>Expected Graduation: May 2029</p>
+                </div>
+                <div class="entry">
+                    <h3>Baylor Distinction Award</h3>
+                    <p>Academic scholarship | 2025–2026</p>
+                </div>
             </div>
         </section>
 
         <section id="experience">
-            <h2>Experience</h2>
-            <div class="entry">
-                <h3>Medical Assistant</h3>
-                <p>Surgical Group of The Woodlands | Summer 2025 and 2026</p>
-                <ul>
-                    <li>Room patients and take basic medical history</li>
-                    <li>Answer office phones and respond to patient calls</li>
-                    <li>Organize patient charts and perform other office tasks</li>
-                    <li>Communicate with insurance companies to verify coverage</li>
-                </ul>
+            <div class="container reveal">
+                <h2>Experience</h2>
+                <div class="entry">
+                    <h3>Medical Assistant</h3>
+                    <p class="meta">Surgical Group of The Woodlands | Summer 2025 and 2026</p>
+                    <ul>
+                        <li>Room patients and take basic medical history</li>
+                        <li>Answer office phones and respond to patient calls</li>
+                        <li>Organize patient charts and perform other office tasks</li>
+                        <li>Communicate with insurance companies to verify coverage</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
         <section id="activities">
-            <h2>Activities &amp; Leadership</h2>
-            <div class="entry">
-                <h3>Director of External Affairs</h3>
-                <p>Baylor Accounting Society | 2025–2026</p>
-                <ul>
-                    <li>Manage the society's relationships with other organizations</li>
-                    <li>Control all aspects of the organization's social media accounts</li>
-                    <li>Oversee and manage the society's recruitment activities</li>
-                </ul>
-            </div>
-            <div class="entry">
-                <h3>Sisterhood Chair</h3>
-                <p>Pi Beta Phi | 2026–2027</p>
-            </div>
-            <div class="entry">
-                <h3>Baylor Women in Business</h3>
-                <p>2025–2026</p>
-                <ul>
-                    <li>Attend monthly meetings and yearly weekend conferences in preparation for career management</li>
-                </ul>
-            </div>
-            <div class="entry">
-                <h3>Other Involvement</h3>
-                <ul>
-                    <li>Pi Beta Phi Sorority, Pledge Class of 2026</li>
-                    <li>Daughters of the Republic of Texas, Judge Nathaniel Hart Davis Chapter | 2025–2026</li>
-                    <li>Daughters of the American Revolution, Spring Creek Chapter | 2025–2026</li>
-                    <li>Young Life, Baylor University | 2025–2026</li>
-                    <li>National Charity League, The Woodlands Chapter (Sustainer) | 2026</li>
-                </ul>
+            <div class="container reveal">
+                <h2>Activities &amp; Leadership</h2>
+                <div class="entry">
+                    <h3>Director of External Affairs</h3>
+                    <p class="meta">Baylor Accounting Society | 2025–2026</p>
+                    <ul>
+                        <li>Manage the society's relationships with other organizations</li>
+                        <li>Control all aspects of the organization's social media accounts</li>
+                        <li>Oversee and manage the society's recruitment activities</li>
+                    </ul>
+                </div>
+                <div class="entry">
+                    <h3>Sisterhood Chair</h3>
+                    <p class="meta">Pi Beta Phi | 2026–2027</p>
+                </div>
+                <div class="entry">
+                    <h3>Baylor Women in Business</h3>
+                    <p class="meta">2025–2026</p>
+                    <ul>
+                        <li>Attend monthly meetings and yearly weekend conferences in preparation for career management</li>
+                    </ul>
+                </div>
+                <div class="entry">
+                    <h3>Other Involvement</h3>
+                    <ul>
+                        <li>Pi Beta Phi Sorority, Pledge Class of 2026</li>
+                        <li>Daughters of the Republic of Texas, Judge Nathaniel Hart Davis Chapter | 2025–2026</li>
+                        <li>Daughters of the American Revolution, Spring Creek Chapter | 2025–2026</li>
+                        <li>Young Life, Baylor University | 2025–2026</li>
+                        <li>National Charity League, The Woodlands Chapter (Sustainer) | 2026</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
         <section id="community">
-            <h2>Community Involvement</h2>
-            <div class="entry">
-                <ul>
-                    <li>Read &gt; Lead &gt; Achieve, Pi Beta Phi Philanthropy | 2026</li>
-                    <li>Regent Care Convalescent Center | 2022–2025</li>
-                    <li>Brookwood Community, The Woodlands | 2022–2025</li>
-                    <li>Meals On Wheels, Montgomery County | 2022–2025</li>
-                    <li>Interfaith Food Pantry | 2022–2025</li>
-                </ul>
+            <div class="container reveal">
+                <h2>Community Involvement</h2>
+                <div class="entry">
+                    <ul>
+                        <li>Read &gt; Lead &gt; Achieve, Pi Beta Phi Philanthropy | 2026</li>
+                        <li>Regent Care Convalescent Center | 2022–2025</li>
+                        <li>Brookwood Community, The Woodlands | 2022–2025</li>
+                        <li>Meals On Wheels, Montgomery County | 2022–2025</li>
+                        <li>Interfaith Food Pantry | 2022–2025</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
         <section id="skills">
-            <h2>Skills</h2>
-            <ul>
-                <li>Communication</li>
-                <li>Teamwork</li>
-                <li>Leadership</li>
-                <li>Organization</li>
-                <li>Social media management</li>
-                <li>Recruitment and relationship management</li>
-            </ul>
+            <div class="container reveal">
+                <h2>Skills</h2>
+                <ul class="chips">
+                    <li>Communication</li>
+                    <li>Teamwork</li>
+                    <li>Leadership</li>
+                    <li>Organization</li>
+                    <li>Social Media Management</li>
+                    <li>Recruitment &amp; Relationship Management</li>
+                </ul>
+            </div>
         </section>
 
         <section id="linkedin">
-            <h2>LinkedIn</h2>
-            <p>Connect with me on LinkedIn to learn more about my professional background.</p>
-            <a class="button" href="https://www.linkedin.com/in/sofia-balette/" target="_blank" rel="noopener">View My LinkedIn</a>
+            <div class="container reveal">
+                <h2>LinkedIn</h2>
+                <p>Connect with me on LinkedIn to learn more about my professional background.</p>
+                <a class="button" href="https://www.linkedin.com/in/sofia-balette/" target="_blank" rel="noopener">View My LinkedIn</a>
+            </div>
         </section>
 
         <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: <a href="mailto:Sofia_balette1@baylor.edu">Sofia_balette1@baylor.edu</a></p>
+            <div class="container reveal">
+                <h2>Contact</h2>
+                <p>Email: <a href="mailto:Sofia_balette1@baylor.edu">Sofia_balette1@baylor.edu</a></p>
+            </div>
         </section>
     </main>
 
     <footer>
         <p>© 2026 Sofia Balette</p>
     </footer>
+
+    <script>
+        var nav = document.querySelector('nav');
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Slow, eased scrolling when a tab or button is clicked
+        document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                var target = document.querySelector(link.getAttribute('href'));
+                if (!target || reduceMotion) return;
+                e.preventDefault();
+
+                var start = window.scrollY;
+                var end = target.getBoundingClientRect().top + start - nav.offsetHeight;
+                var distance = end - start;
+                var duration = 1300; // milliseconds: raise for slower, lower for faster
+                var startTime = null;
+
+                function ease(t) {
+                    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+                }
+
+                function step(now) {
+                    if (startTime === null) startTime = now;
+                    var progress = Math.min((now - startTime) / duration, 1);
+                    window.scrollTo(0, start + distance * ease(progress));
+                    if (progress < 1) requestAnimationFrame(step);
+                }
+                requestAnimationFrame(step);
+            });
+        });
+
+        // Highlight the tab for the section you're viewing
+        var links = document.querySelectorAll('nav a');
+        var sectionObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    links.forEach(function (l) {
+                        l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id);
+                    });
+                }
+            });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        document.querySelectorAll('main section').forEach(function (s) { sectionObserver.observe(s); });
+
+        // Fade sections in as they appear
+        var revealObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
+    </script>
 
 </body>
 </html>
