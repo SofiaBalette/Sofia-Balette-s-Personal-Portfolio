@@ -41,10 +41,6 @@ header p {
     margin-bottom: 22px;
 }
 
-.hero-buttons {
-    margin-top: 28px;
-}
-
 /* NAVIGATION (sticky tabs) */
 nav {
     position: sticky;
@@ -180,11 +176,9 @@ section a {
     color: #1d5fa7;
 }
 
-.button,
 section a.button {
     display: inline-block;
     margin-top: 12px;
-    margin-right: 10px;
     padding: 12px 26px;
     background-color: #1d5fa7;
     color: white;
@@ -193,24 +187,8 @@ section a.button {
     transition: background-color 0.2s;
 }
 
-.button:hover,
 section a.button:hover {
     background-color: #0b2341;
-}
-
-header .button:hover {
-    background-color: #2f78c4;
-}
-
-.button-light {
-    background-color: transparent;
-    border: 2px solid white;
-    padding: 10px 24px;
-}
-
-header .button-light:hover {
-    background-color: white;
-    color: #0b2341;
 }
 
 /* FADE-IN ON SCROLL (only when JavaScript is running) */
