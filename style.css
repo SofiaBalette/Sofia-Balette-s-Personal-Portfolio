@@ -42,8 +42,8 @@ nav {
 nav a {
     color: #0b2341;
     text-decoration: none;
-    padding: 16px 20px;
-    font-size: 14px;
+    padding: 16px 16px;
+    font-size: 13px;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -101,17 +101,26 @@ ul {
     padding-left: 20px;
 }
 
+.entry ul {
+    margin-top: 8px;
+}
+
 section a {
     color: #1d5fa7;
 }
 
 section a.button {
     display: inline-block;
-    margin-top: 20px;
+    margin-top: 12px;
+    margin-right: 10px;
     padding: 12px 24px;
     background-color: #0b2341;
     color: white;
     text-decoration: none;
+}
+
+section a.button:hover {
+    background-color: #1d5fa7;
 }
 
 footer {
